@@ -27,7 +27,7 @@ jobs:
         env:
           VITE_API_BASE: ${{ vars.VITE_API_BASE || 'https://zebilo.ir/wp-json/zabilo/v1' }}
         run: |
-          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+          if [ -f package-lock.json ]; then npm ci --legacy-peer-deps; else npm install --legacy-peer-deps; fi
           npm test
           npm run lint
           npm run build
