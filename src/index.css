@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --safir-primary: #0F7B33;
+    --safir-primary-dark: #0A5F26;
+    --safir-bg: #F6FAF7;
+    --safir-mint: #EFF7F1;
+    --safir-text: #14261A;
+    --safir-muted: #55665A;
+    --safir-border: #D4E6D9;
+    --safir-safe-top: env(safe-area-inset-top, 0px);
+    --safir-safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  html[data-native="true"] {
+    --safir-safe-top: max(env(safe-area-inset-top, 0px), 28px);
+    --safir-safe-bottom: max(env(safe-area-inset-bottom, 0px), 12px);
+  }
+
+  html,
+  body {
+    font-family: 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    direction: rtl;
+    background-color: var(--safir-bg);
+    color: var(--safir-text);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.leaflet-container {
+  font-family: 'Vazirmatn', system-ui, sans-serif !important;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "سفیر زبیلو",
+  "description": "اپلیکیشن اختصاصی پیک‌های فروشگاه اینترنتی زبیلو برای مشاهده مأموریت‌ها، مسیریابی و ثبت تحویل سفارش.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
